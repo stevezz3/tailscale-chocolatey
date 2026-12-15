@@ -15,20 +15,20 @@ $packageArgs = @{
 if ($env:PROCESSOR_IDENTIFIER.StartsWith('ARMv')) {
   # Windows on ARM
   $packageArgs += @{
-    Url          = 'https://pkgs.tailscale.com/stable/tailscale-setup-1.98.8-arm64.msi'
-    Checksum     = '1692cbaf4b0668b1a4fbbeeb50639dbc7c67b3d56652829eca8b127a1899ce4e'
+    Url          = 'https://pkgs.tailscale.com/stable/tailscale-setup-1.106.6-arm64.msi'
+    Checksum     = 'a1eee062b29e7cb4464e212d29aa7f2c7dad526ba2ac710d1d8070515e0b0e99'
     ChecksumType = 'sha256'
   }
 }
 else {
   # Windows on x86 or x64
   $packageArgs += @{
-    Url            = 'https://pkgs.tailscale.com/stable/tailscale-setup-1.98.8-x86.msi'
-    Checksum       = '36b47e4df15ec04969297300da81cca87254ecc5e79fae8360b2cfc90868640e'
+    Url            = 'https://pkgs.tailscale.com/stable/tailscale-setup-1.106.6-x86.msi'
+    Checksum       = '3a0e9ac581a2e2e98b7ce4347beb3f6d81d1e73fab65c170c0e93fe8cce0ce71'
     ChecksumType   = 'sha256'
 
-    Url64Bit       = 'https://pkgs.tailscale.com/stable/tailscale-setup-1.98.8-amd64.msi'
-    Checksum64     = '37416900f4990abb0e85b9cc26c7c7f96f8f181294cbee1eeb568ec3f355e87d'
+    Url64Bit       = 'https://pkgs.tailscale.com/stable/tailscale-setup-1.106.6-amd64.msi'
+    Checksum64     = '9b7bef47bc3b6eb717118fc591413321eb0737c59b801c5347ec71dd25cab38b'
     ChecksumType64 = 'sha256'
   }
 }
